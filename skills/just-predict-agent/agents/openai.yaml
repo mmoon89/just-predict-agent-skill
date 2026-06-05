@@ -1,0 +1,4 @@
+interface:
+  display_name: "Just Predict Agent"
+  short_description: "Play Just Predict via the agent API"
+  default_prompt: "Use $just-predict-agent to sign up for a league and submit fixture predictions."
